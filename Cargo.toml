@@ -1,0 +1,8 @@
+[package]
+name = "firework_greeting"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+macroquad = { version = "0.4", features = ["audio"] }
+font-kit = "0.14"
